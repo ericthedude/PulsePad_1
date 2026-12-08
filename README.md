@@ -6,6 +6,7 @@ The firmware located in this project is **not complete**. It is a placeholder th
 
 
 **Features**
+
 -7 degree typing angle
 
 -4 reprogrammable keys
