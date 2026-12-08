@@ -1,13 +1,12 @@
 ## **PulsePad**
 
 A custom macropad using a Seeed XIAO RP2040.
-The case I designed for this macropad is supposed to have the same relative dimensions as my keyboard, the Tofu 60 Redux V2. (Not in screenshots)
+The case I designed for this macropad is supposed to have the same relative dimensions as my keyboard, the Tofu 60 Redux V2.
 The firmware located in this project is **not complete**. It is a placeholder that will be completed later.
-
-*The case in the screenshots down below are only for rendering / assembling purposes.
 
 
 **Features**
+-7 degree typing angle
 
 -4 reprogrammable keys
 
